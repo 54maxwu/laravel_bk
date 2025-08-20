@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(composer create-project:*)",
+      "Bash(php:*)",
+      "Bash(mkdir:*)",
+      "Bash(rm:*)",
+      "Bash(composer --version)",
+      "Bash(move:*)",
+      "Bash(where composer)",
+      "Bash(composer install:*)",
+      "Bash(touch:*)",
+      "Bash(composer require:*)",
+      "Bash(npm install)",
+      "Bash(npm run build:*)",
+      "Bash(del \"app\\Filament\\Pages\\Dashboard.php\")",
+      "Bash(composer:*)",
+      "Bash(.optimize.bat)",
+      "Bash(cat:*)",
+      "Bash(dir:*)",
+      "Bash(grep:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
